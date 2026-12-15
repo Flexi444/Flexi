@@ -12540,7 +12540,7 @@ export const WEB_EVENTS: Event[] = [
 			isLid: [5, 'boolean'],
 			isMessageMediaRetry: [10, 'boolean'],
 			isMessageRetry: [6, 'boolean'],
-			isSecretEncryptedMsg: [8, 'boolean'],
+			R9XSelfEncryptedMsg: [8, 'boolean'],
 			messageIsForward: [11, 'boolean'],
 			messageMediaType: [
 				2,
