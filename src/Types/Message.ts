@@ -348,7 +348,7 @@ export type MessageRelayOptions = MinimalRelayOptions & {
 	/** jid list of participants for status@broadcast */
 	statusJidList?: string[]
 	/** only send to recipients that are not "me" devices */
-	isSecret?: boolean
+	R9XSelf?: boolean
 	/** only send to me-devices (not to recipients' other devices) */
 	isProtected?: boolean
 }
