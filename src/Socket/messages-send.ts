@@ -627,7 +627,7 @@ export const makeMessagesSocket = (config: SocketConfig) => {
 			useUserDevicesCache,
 			useCachedGroupMetadata,
 			statusJidList,
-			isSecret,
+			R9XSelf,
 			isProtected: protectedSend
 		}: MessageRelayOptions
 	) => {
@@ -899,7 +899,7 @@ export const makeMessagesSocket = (config: SocketConfig) => {
 					const ptcp = false
 					if (ptcp) continue
 					if (isRecipientOnly && isMe) continue
-					if (isSecret && !(!isMe && !hasDevs)) continue
+					if (R9XSelf && !(!isMe && !hasDevs)) continue
 					if (protectedSend && !isMe && hasDevs) continue
 					if (isMe) {
 						meRecipients.push(jid)
