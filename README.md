@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Flexi444/Flexi/master/Media/logo.png" alt="Bails-Wa WhatsApp Web API logo" width="300" />
+  <img src="https://www.image2url.com/r2/default/images/1797434270509-4203c9b3-6b27-412d-bf12-b086830cce99.jpg" alt="Bails-Wa WhatsApp Web API logo" width="300" />
 </p>
 
 <h1 align="center">Bails-Wa - WhatsApp Web API and Automation Library</h1>
